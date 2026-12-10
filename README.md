@@ -90,8 +90,6 @@ http://naco.local/api/...   -> backend
 
 ## 4. Configuration des variables d'environnement
 
-Le vrai token TMDB ne doit jamais être envoyé sur Git.
-
 Créer le fichier de configuration backend :
 
 ```bash
